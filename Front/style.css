@@ -1,0 +1,253 @@
+/* RESET DE ESTILOS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d1611; /* Verde floresta ultra escuro, tom de luxo noturno */
+    color: #e3e8e5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* HEADER / HERO */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 24px 60px 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.logo-container {
+    margin-bottom: 35px;
+}
+
+.logo-img {
+    max-width: 200px;
+    height: auto;
+    display: block;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 300;
+    letter-spacing: -1px;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: #8fa89b; /* Verde acinzentado sutil */
+    max-width: 600px;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+/* BOTÕES / CTA */
+.cta-group {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 14px 28px;
+    border-radius: 50px; /* Estilo arredondado moderno */
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #e58e3a; /* O Laranja pôr do sol da sua logo */
+    color: #0d1611;
+}
+
+.btn-primary:hover {
+    background-color: #fca852;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(229, 142, 58, 0.15);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+/* SEÇÃO DA GALERIA */
+.galeria-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 24px 100px 24px;
+    width: 100%;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-badge {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #e58e3a;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: 300;
+    color: #ffffff;
+}
+
+/* GRID ASSIMÉTRICO (Inspirado no layout limpo enviado) */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 300px;
+    background-color: #14221a;
+    
+    /* Configuração para a animação incremental */
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUpBlur 1s cubic-bezier(0.215, 0.610, 0.355, 1) forwards;
+    animation-delay: calc(var(--delay) * 180ms); /* Tempo perfeito de delay sequencial */
+}
+
+/* Modificadores de tamanho para criar dinamismo visual premium */
+.gallery-item.item-wide {
+    grid-column: span 2;
+}
+
+.gallery-item.item-tall {
+    grid-row: span 2;
+    height: 620px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Efeito Hover Elegante nas Imagens */
+.gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+.item-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(13, 22, 17, 0.8) 0%, rgba(13, 22, 17, 0) 60%);
+    display: flex;
+    align-items: flex-end;
+    padding: 24px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.gallery-item:hover .item-overlay {
+    opacity: 1;
+}
+
+.item-overlay span {
+    color: #ffffff;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    font-weight: 300;
+}
+
+/* ANIMATION KEYFRAME */
+@keyframes fadeInUpBlur {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RODAPÉ */
+.footer {
+    text-align: center;
+    padding: 60px 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    width: 100%;
+}
+
+.footer p {
+    font-size: 0.9rem;
+    color: #61756a;
+}
+
+.footer-sub {
+    font-size: 0.8rem !important;
+    margin-top: 6px;
+    color: #43544b !important;
+}
+
+/* RESPONSIVIDADE (MOBILE FIRST SENSATO) */
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .gallery-item.item-wide {
+        grid-column: span 2;
+    }
+    .gallery-item.item-tall {
+        grid-row: span 1;
+        height: 300px;
+    }
+    .hero-title {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    .gallery-item.item-wide {
+        grid-column: span 1;
+    }
+    .hero {
+        padding-top: 40px;
+    }
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    .cta-group {
+        flex-direction: column;
+        width: 100%;
+    }
+    .btn-primary, .btn-secondary {
+        text-align: center;
+        width: 100%;
+    }
+}

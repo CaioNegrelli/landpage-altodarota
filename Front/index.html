@@ -3,116 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alto da Rota — Natureza & Cabanas</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <title>Alto da Rota | Natureza e Cabanas</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <section class="hero">
-        <h1 class="hero-logo">Alto da Rota</h1>
-        <p class="hero-subtitle">Desconecte da rotina urbana e viva a calmaria em nossas cabanas exclusivas cercadas de natureza.</p>
-        <a href="#contato" class="cta-main-btn">Reservar Via WhatsApp</a>
-    </section>
-
-    <section class="gallery-section">
-        <h2 class="section-title">A Experiência</h2>
+    <!-- Header Minimalista -->
+    <header class="hero">
+        <div class="logo-container">
+            <!-- Ajustado para ler o arquivo 'logo' exatamente como está no seu Windows -->
+            <img src="../Imagens/logo.png" alt="Alto da Rota Logo" class="logo-img">
+        </div>
+        <h1 class="hero-title">Desconecte do urbano. Viva o essencial.</h1>
+        <p class="hero-subtitle">Um refúgio exclusivo cercado pela calmaria e sofisticação da natureza.</p>
         
-        <div class="carousel-container">
-            <div class="carousel-slide active">
-                <img src="https://images.unsplash.com/photo-1587061949409-02df41d5e562?auto=format&fit=crop&w=800&q=80" alt="Interior da Cabana">
-                <div class="slide-caption">Interior acolhedor com arquitetura moderna e minimalista.</div>
-            </div>
-            <div class="carousel-slide">
-                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Vista da Banheira / Jacuzzi">
-                <div class="slide-caption">Momentos únicos de relaxamento com vista panorâmica para o vale.</div>
-            </div>
-            <div class="carousel-slide">
-                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Natureza ao redor">
-                <div class="slide-caption">Imersão completa em meio à mata intocada e ar puro da serra.</div>
-            </div>
+        <div class="cta-group">
+            <a href="https://wa.me/554998285687" target="_blank" class="btn-primary">Reservar no WhatsApp</a>
+            <a href="https://www.instagram.com/altodarota_naturezaecabanas?igsh=MWtkbmoxdHZ3ZDhwNQ%3D%3D" target="_blank" class="btn-secondary">Siga no Instagram</a>
+        </div>
+    </header>
 
-            <button class="carousel-btn btn-prev" onclick="changeSlide(-1)">&#10094;</button>
-            <button class="carousel-btn btn-next" onclick="changeSlide(1)">&#10095;</button>
+    <!-- Seção Galeria de Experiências -->
+    <main class="galeria-section">
+        <div class="section-intro">
+            <p class="section-badge">A Experiência</p>
+            <h2 class="section-title">O que espera por você no refúgio</h2>
         </div>
 
-        <div class="carousel-dots">
-            <div class="dot active" onclick="currentSlide(0)"></div>
-            <div class="dot" onclick="currentSlide(1)"></div>
-            <div class="dot" onclick="currentSlide(2)"></div>
-        </div>
-    </section>
-
-    <section class="details-section">
-        <h2 class="section-title">O que espera por você</h2>
-        
-        <div class="grid-details">
-            <div class="detail-card">
-                <h3>O Refúgio</h3>
-                <p>Projetado milimetricamente para casais e pessoas que buscam privacidade, conforto premium e uma desconexão restauradora da rotina acelerada da cidade.</p>
-            </div>
-            <div class="detail-card">
-                <h3>Comodidades Incríveis</h3>
-                <ul class="features-list">
-                    <li>Jacuzzi de hidromassagem privativa</li>
-                    <li>Cama Queen-size térmica de alto padrão</li>
-                    <li>Cozinha completa equipada com utensílios</li>
-                    <li>Wi-Fi de alta velocidade e Smart TV</li>
-                    <li>Ar condicionado quente e frio</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact-section" id="contato">
-        <h2 class="section-title">Viva essa experiência</h2>
-        <p style="font-size: 0.95rem; color: #b0c2ba;">Escolha a sua data ideal e venha renovar as suas energias no Alto da Rota.</p>
-        
-        <div class="buttons-wrapper">
-            <a href="https://wa.me/SEU_NUMERO_AQUI" target="_blank" class="action-btn btn-whatsapp">
-                <span>💬</span> Falar Conosco no WhatsApp
-            </a>
+        <!-- Grid corrigido com o caminho correto da pasta de Imagens -->
+        <div class="gallery-grid">
             
-            <a href="https://www.instagram.com/altodarota_naturezaecabanas/" target="_blank" class="action-btn btn-instagram">
-                <span>📸</span> Siga nosso Instagram
-            </a>
-        </div>
-    </section>
+            <div class="gallery-item item-wide" style="--delay: 1;">
+                <img src="../Imagens/foto1.jpg" alt="Pôr do sol na piscina">
+                <div class="item-overlay"><span>Pôr do sol na piscina</span></div>
+            </div>
 
-    <footer>
-        <p>&copy; 2026 Alto da Rota — Natureza e Cabanas. Todos os direitos reservados.</p>
+            <div class="gallery-item" style="--delay: 2;">
+                <img src="../Imagens/foto2.jpg" alt="Conexão com a névoa">
+                <div class="item-overlay"><span>Conexão com a névoa</span></div>
+            </div>
+
+            <div class="gallery-item" style="--delay: 3;">
+                <img src="../Imagens/foto3.jpg" alt="Dias ensolarados">
+                <div class="item-overlay"><span>Dias ensolarados</span></div>
+            </div>
+
+            <div class="gallery-item" style="--delay: 4;">
+                <img src="../Imagens/foto4.jpg" alt="Nossa Cabana">
+                <div class="item-overlay"><span>Nossa Cabana</span></div>
+            </div>
+
+            <div class="gallery-item item-tall" style="--delay: 5;">
+                <img src="../Imagens/foto5.jpg" alt="Piscina e Deck">
+                <div class="item-overlay"><span>Piscina e Deck</span></div>
+            </div>
+
+            <div class="gallery-item" style="--delay: 6;">
+                <img src="../Imagens/foto6.jpg" alt="Calmaria matinal">
+                <div class="item-overlay"><span>Calmaria matinal</span></div>
+            </div>
+
+            <div class="gallery-item" style="--delay: 7;">
+                <img src="../Imagens/foto7.jpg" alt="Área de lazer">
+                <div class="item-overlay"><span>Área de lazer</span></div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Rodapé Minimalista -->
+    <footer class="footer">
+        <p>&copy; 2026 Alto da Rota. Todos os direitos reservados.</p>
+        <p class="footer-sub">Herval d'Oeste - Santa Catarina</p>
     </footer>
 
-    <script>
-        let currentSlideIndex = 0;
-        const slides = document.querySelectorAll('.carousel-slide');
-        const dots = document.querySelectorAll('.dot');
-        let slideInterval = setInterval(() => changeSlide(1), 5000);
-
-        function showSlide(index) {
-            clearInterval(slideInterval);
-            slideInterval = setInterval(() => changeSlide(1), 5000);
-
-            if (index >= slides.length) currentSlideIndex = 0;
-            else if (index < 0) currentSlideIndex = slides.length - 1;
-            else currentSlideIndex = index;
-
-            slides.forEach(slide => slide.classList.remove('active'));
-            dots.forEach(dot => dot.classList.remove('active'));
-
-            slides[currentSlideIndex].classList.add('active');
-            dots[currentSlideIndex].classList.add('active');
-        }
-
-        function changeSlide(direction) {
-            showSlide(currentSlideIndex + direction);
-        }
-
-        function currentSlide(index) {
-            showSlide(index);
-        }
-    </script>
 </body>
 </html>
